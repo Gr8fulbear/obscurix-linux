@@ -8,4 +8,6 @@ Use Python 3.12+, no third-party runtime dependencies. Run the commands under RE
 
 Work on synthetic fixtures only. Never add shell execution, credentials, real privilege escalation or host file operations to jokes. Keep factual release notes and real security reports separate from satire. All concepts and invented statistics must be visibly labeled. Use original branding/artwork and record dependencies or asset provenance in docs/DEPENDENCIES.md.
 
-Until ownership/license/publication decisions are approved, review locally using Git diffs and docs/ISSUES.md. No external contribution or publication workflow is assumed. Do not submit proprietary or unlicensed third-party material.
+Read [RFA-IX](RFA-IX.md) and choose a [starter task](docs/CONTRIBUTOR_TASKS.md). Use a focused issue for reproducible bugs or research proposals and a pull request for reviewed changes once publication is complete. State expected versus observed behavior and include relevant checks. Contributions are under the project MIT license; submit only material you have the right to contribute. Do not submit proprietary or unlicensed third-party material.
+
+Automation and generated artwork are used in this project; their provenance is recorded in the asset inventory. Contributors remain responsible for understanding, testing and reviewing their submissions.

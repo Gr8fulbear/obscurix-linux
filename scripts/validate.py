@@ -9,6 +9,9 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 
 def main():
+    # Preserve Unicode fixture names when Windows stdout uses a legacy encoding.
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
     print(f'Platform: {platform.platform()}')
     print(f'Python: {sys.version}')
     print('Working directory: ' + str(Path.cwd()))

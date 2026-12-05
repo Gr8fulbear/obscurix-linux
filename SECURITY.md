@@ -1,6 +1,6 @@
 ﻿# Security — genuine software policy
 
-The Compliance Console is a satirical demonstration, not a security product, encryption system or sandbox boundary. Do not store real secrets in its fixtures. Only synthetic demo data is supported. See the architecture and threat model for containment limits and concurrent-tampering risks.
+The Compliance Console operates on synthetic fixtures. Its fictional security posture does not provide encryption or a security boundary. Do not store real secrets in its fixtures. See the architecture and threat model for containment limits and concurrent-tampering risks.
 
 ## Real vulnerability reports
 

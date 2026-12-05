@@ -1,14 +1,21 @@
-# Obscurix Linux
+# ObscurIX Linux (OiX)
 
-**Bringing laughter back to Linux.**
+**Operational uncertainty. Assured.**
+
+**O for Obscurix, IX for Linux, nine for reasons unknown.**
+
+Our assessment identified convenience as an insufficiently investigated source of security incidents. ObscurIX is conducting its removal assessment.
+
+**[RFA-IX: Request for Authorized Confusion](RFA-IX.md)** invites contributors to explore command semantics, filesystem conventions and a future operational Linux environment. Start with the working Compliance Console below or a [bounded contributor task](docs/CONTRIBUTOR_TASKS.md). LOST, our penguin mascot, remains unavailable for location verification.
+
 
 **SATIRE:** Obscurix is a fictional enterprise cybersecurity vendor. Obfuscation is not encryption or real security. Certifications, hardware and editions are fictional concepts.
 
 ## Actual project status
 
-Local development prototype, version `0.1.0-dev`; no released distribution, installer, ISO, desktop, hardware, hosted service or downloads. M0 documentation and site scaffold are drafted; M1 implements a read-only Python Compliance Console. Debian validation is pending. See [validation](docs/validation/REPORT.md), [roadmap](ROADMAP.md) and the [local issue tracker](docs/ISSUES.md).
+Development build, version `0.1.0-dev`; no released distribution, installer, ISO, desktop, hardware, hosted service or downloads. M0 documentation and site scaffold are drafted; M1 implements a read-only Python Compliance Console. Debian validation is pending. See [validation](docs/validation/REPORT.md), [roadmap](ROADMAP.md) and the [local issue tracker](docs/ISSUES.md).
 
-This repository is intended to become open source. License approval is pending; no license grant has been finalized. Repository ownership, visibility, naming availability, publication, domains and outreach await owner review. No remote has been configured.
+Code and project documentation are available under the [MIT License](LICENSE). Artwork provenance is recorded in [the asset inventory](docs/DEPENDENCIES.md). Public GitHub publication is authorized for `gratefuldeadbolt/obscurix-linux`; publication status is tracked in [the launch record](docs/LAUNCH.md). No public ISO or hosted service is claimed.
 
 ## Run locally
 
@@ -43,7 +50,7 @@ python console.py --map 'home=Personnel Space' --map '資料=文書'
 python console.py --no-humor
 ```
 
-Default labels are `home=h0M3$` and `etc=3tC!`. Mapping overrides take effect only for this session; directory contents never move. Sources are existing demo directory basenames; labels apply consistently to matching components, not substrings. All displayed basenames must remain unique under Unicode NFC normalization and case folding, including unmapped names. Duplicate source options, ambiguous targets, separators, drive notation, dot segments and control characters are rejected. Literal symbols in labels are not shell-expanded. See [sandbox rules](docs/sandbox.md).
+Default labels are `home=h0M3$` and `etc=3tC!`. Mapping overrides take effect only for this session; directory contents never move. Sources are existing controlled directory basenames; labels apply consistently to matching components, not substrings. All displayed basenames must remain unique under Unicode NFC normalization and case folding, including unmapped names. Duplicate source options, ambiguous targets, separators, drive notation, dot segments and control characters are rejected. Literal symbols in labels are not shell-expanded. See [sandbox rules](docs/sandbox.md).
 
 ## Command matrix
 

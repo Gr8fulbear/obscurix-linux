@@ -26,14 +26,14 @@ class DemoTree:
             for name in dirs + files:
                 path = Path(parent) / name
                 if path.is_symlink() or path.is_junction():
-                    raise ConsoleError("Links are forbidden in the demo tree")
+                    raise ConsoleError("Links are forbidden in the controlled filesystem")
                 names.add(name)
             directories.update(dirs)
         for source, target in self.mapping.items():
             valid_label(source)
             valid_label(target)
             if source not in directories:
-                raise ConsoleError(f"Mapping source is not a demo directory: {source}")
+                raise ConsoleError(f"Mapping source is not a controlled directory: {source}")
         rendered = [label_key(self.mapping.get(name, name)) for name in names]
         if len(rendered) != len(set(rendered)):
             raise ConsoleError("Ambiguous mapping: labels collide (including case/Unicode)")
@@ -53,7 +53,7 @@ class DemoTree:
                 continue
             if token == "..":
                 if not parts:
-                    raise ConsoleError("Path would leave the demo tree")
+                    raise ConsoleError("Path would leave the controlled filesystem")
                 parts.pop()
             else:
                 valid_label(token)
@@ -73,17 +73,17 @@ class DemoTree:
             if current.is_symlink() or current.is_junction():
                 raise ConsoleError("Symlinks and junctions are forbidden")
             if not current.exists():
-                raise ConsoleError("No such demo path")
+                raise ConsoleError("No such controlled path")
         try:
             current.resolve(strict=True).relative_to(self.root)
         except ValueError as error:
-            raise ConsoleError("Path would leave the demo tree") from error
+            raise ConsoleError("Path would leave the controlled filesystem") from error
         return current
 
     def relocate(self, text="/"):
         parts, path = self.resolve(text)
         if not path.is_dir():
-            raise ConsoleError("Not a demo directory")
+            raise ConsoleError("Not a controlled directory")
         self.cwd = parts
         return self.virtual(parts)
 
@@ -121,8 +121,8 @@ def populate(root):
     for name in ("home", "etc", "home/Project Notes", "home/資料"):
         (root / name).mkdir(parents=True, exist_ok=True)
     for name, content in {
-        "home/welcome.txt": "Synthetic demonstration data. No secrets.\n",
-        "home/Project Notes/plan.txt": "Bring laughter back to Linux.\n",
+        "home/welcome.txt": "Personnel onboarding record. Classification: unrestricted.\n",
+        "home/Project Notes/plan.txt": "Reduce unauthorized usability.\n",
         "home/資料/café.txt": "Unicode is not encryption.\n",
         "etc/policy.conf": "productivity = suspicious\n",
         ".audit": "Fictional compliance complete.\n",

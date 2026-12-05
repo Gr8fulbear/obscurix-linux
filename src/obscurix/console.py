@@ -120,9 +120,9 @@ def parse_mappings(values):
     return mappings
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Obscurix satirical, read-only demo console")
+    parser = argparse.ArgumentParser(description="Obscurix Compliance Console - read-only controlled environment")
     parser.add_argument("--map", action="append", default=[], metavar="SOURCE=LABEL",
-                        help="Override a demo directory label, e.g. home=Personnel")
+                        help="Override a controlled directory label, e.g. home=Personnel")
     parser.add_argument("--no-humor", action="store_true", help="Hide command jokes")
     options = parser.parse_args(argv)
     try:
@@ -130,7 +130,7 @@ def main(argv=None):
             root = Path(temporary)
             populate(root)
             console = Console(DemoTree(root, parse_mappings(options.map)), not options.no_humor)
-            print("Obscurix Compliance Console 0.1.0-dev | SATIRE | temporary read-only demo")
+            print("Obscurix Compliance Console 0.1.0-dev | SATIRE | controlled read-only environment")
             print("Use declassify for help; escape, EOF, or Ctrl+C returns to your normal terminal.")
             while console.running:
                 try:

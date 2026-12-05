@@ -4,8 +4,8 @@ This file is the real local tracker for this pass. A hosted tracker awaits an ow
 
 | ID | State | Work / acceptance |
 |---|---|---|
-| ISSUE-001 | Owner decision | Confirm name spelling/availability, repository owner and eventual visibility. GitHub access and remote availability not checked during local-only pass. |
-| ISSUE-002 | Owner decision | Select license before public release. MIT is a candidate for a small permissive prototype; owner must approve the actual grant and copyright holder. No LICENSE installed. |
+| ISSUE-001 | Publication pending | Owner selected public gratefuldeadbolt/obscurix-linux. Connected account verified; repository creation/upload still pending. |
+| ISSUE-002 | Complete | Owner selected MIT; LICENSE added with gratefuldeadbolt and ObscurIX contributors as holders. |
 | ISSUE-003 | Owner decision | Configure real private security reporting and support policy before publication. |
 | ISSUE-004 | Pending environment | Run complete suite in disposable Debian with Python 3.12+, ensure Linux symlink test passes rather than skips, verify POSIX permissions and shell fallback; see validation report. |
 | ISSUE-005 | Deferred | M2 site publication, gallery and community preview require explicit authorization. No outreach or domain action. |

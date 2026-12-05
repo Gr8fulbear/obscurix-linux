@@ -2,7 +2,29 @@
 
 **Date:** December 5, 2026  
 **Status:** Concept and implementation brief; repository and software not yet created.  
-**Mission:** Bringing laughter back to Linux.
+**Mission:** Operational uncertainty. Assured.
+
+## Editorial direction
+
+Keep public-facing copy straight-faced and bureaucratic. Let the contradictions, security theater and deliberate unusability carry the humor; do not announce that the project is trying to make people laugh. Retain the concise satire notice and accurate development/release status. Public-facing copy calls the running software the Compliance Console, its data a controlled filesystem, and its operation a controlled session. Avoid demo/prototype labels in the user experience; record implementation limits plainly in technical documentation. Never imply an ISO, installer or security feature exists when it does not.
+
+## Parody logic and policy writing
+
+The foundation of Obscurix parody is confident reasoning that almost works, combined with sound security principles applied to the wrong category of problem. This governs policy, command explanations, product descriptions and support responses.
+
+Build each policy from a legitimate security premise, introduce a plausible but invalid inference or category error, then prescribe a concrete inconvenience as a security control. Describe the inconvenience as evidence that the control is working. Keep the language precise, bureaucratic and entirely earnest. Do not explain the logical flaw in public copy or add a punchline announcing the joke.
+
+Canonical example: password complexity requirements applied to directory issuance. Directory names require mixed case, numbers and special characters; expire every 90 days; and cannot resemble their previous twelve values. The official rationale is that memorable paths facilitate unauthorized navigation. These requirements are fictional policy concepts, not claims about implemented behavior.
+
+Other patterns: documentation reduces uncertainty, uncertainty deters attackers, therefore documentation assists attackers; attackers modify files, users cannot modify files, therefore users cannot be attackers. Prefer a recognizable premise and one subtle defective inference over arbitrary nonsense.
+
+This is editorial doctrine, not executable security logic. Keep technical documentation, implementation status and actual filesystem safeguards accurate. The existing console supports virtual labels; it does not implement directory expiry or naming-history enforcement.
+
+## Current mascot direction
+
+See [website/assets/LOGO.md](website/assets/LOGO.md) for the owner-selected O-with-centered-IX logo, its purpose and usage. O stands for Obscurix, IX is nine for reasons unknown and a playful nod to Linux. LOST remains the penguin mascot.
+
+See [MASCOT.md](MASCOT.md) for LOST, the official penguin mascot, approved copy, visual direction and proposed website behavior. This supplements the historical brief below.
 
 ## 1. Project vision
 
@@ -180,7 +202,7 @@ Mandatory Informed Consent Without Practical Comprehension: mock 847-page agreem
 
 ## 12. Corporate ecosystem and marketing website
 
-- Hero: three brand pillars and “Bringing laughter back to Linux.”
+- Hero: three brand pillars and “Operational uncertainty. Assured.”
 - Features and sidebars: command jokes, Deep Root Protection, decoy tree, GUI concept gallery.
 - Threat model: adversaries possess advanced computational capabilities but limited spelling proficiency (satire).
 - Benchmarks: Mean Time to Locate (MTTL), fictional 47% increase in time to find configs; celebrate reduced usability. Label invented metrics.
@@ -227,3 +249,11 @@ Use verified Debian live-build workflow, XFCE theme and custom packages. Test in
 A Linux user can discover the joke, learn the alternative commands, perform safe real tasks in the demonstration, and contribute improvements. The underlying Debian environment remains dependable. The fictional marketing is entertaining but does not misrepresent actual security, hardware availability or accreditation. The repository provides authentic evidence of development and test progress.
 
 **Codex: begin with M0 and M1. Do not attempt all later milestones in the first pass. Report what was actually created, tested and committed, what remains proposed, and any decisions requiring owner input.**
+
+Official logo line: **O for Obscurix, IX for Linux, nine for reasons unknown.**
+
+## Public launch authorization and current invitation
+
+The owner authorized publication to the public GitHub repository `gratefuldeadbolt/obscurix-linux` and selected MIT. `LICENSE` records the grant. `RFA-IX.md` invites contributors, `docs/CONTRIBUTOR_TASKS.md` scopes first contributions, and `docs/LAUNCH.md` tracks actual publication state. These decisions supersede earlier pending owner/license/publication instructions for this specific repository. Domains, purchases and unsolicited community outreach remain outside the authorization.
+
+The launch positions ObscurIX (OiX) as a working Compliance Console and research initiative toward an operational distro. Proposed Observer, Compliant and Fully LOST profiles and rhizome/buried-root architecture are not implemented distro features. Public copy remains deadpan; engineering status remains factual.

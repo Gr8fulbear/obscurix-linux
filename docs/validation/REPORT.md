@@ -60,3 +60,9 @@ These checks are not completed by Windows testing or by the existence of Kali/Ub
 ## Known limitations / decisions
 
 No hostile concurrent mutation protection; path validation is not a security boundary. Only synthetic, read-only fixtures are supported. `peek -l` reports type rather than full Unix metadata. No batch-shell compatibility contract, host command execution or data modification. A forcibly killed process may leave synthetic temporary data. No license grant, remote repository, hosted tracker, security contact, publication or domain/outreach decision has been finalized. M0 owner gates and M1 Debian acceptance remain open in docs/ISSUES.md.
+
+## Public-launch preparation validation
+
+The current working tree passed `python scripts/validate.py` on Windows with Python 3.14.7: 12 tests passed and 2 platform-dependent tests skipped. Generated command references and all three static pages passed their checks. The command-sequence subprocess completed successfully. The runner now emits UTF-8 output on Windows so Unicode fixture names do not fail under the legacy stdout encoding.
+
+Linux/Windows CI is configured in `.github/workflows/checks.yml`, but hosted results are not yet available. Debian-specific validation remains pending. The older sample session and environment descriptions above are historical records, not the current banner or publishing state.
