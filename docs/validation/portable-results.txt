@@ -1,0 +1,71 @@
+﻿Platform: Windows-10-10.0.19045-SP0
+Python: 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]
+Working directory: C:\Users\user\obscurix-linux
+test_custom_mapping_and_collisions (test_console.ConsoleTests.test_custom_mapping_and_collisions) ... ok
+test_documented_entrypoint_cleanup_and_exit_codes (test_console.ConsoleTests.test_documented_entrypoint_cleanup_and_exit_codes) ... ok
+test_mapping_round_trip_for_every_fixture (test_console.ConsoleTests.test_mapping_round_trip_for_every_fixture) ... ok
+test_no_humor_and_eof_interrupt (test_console.ConsoleTests.test_no_humor_and_eof_interrupt) ... ok
+test_parent_process_and_environment_unchanged (test_console.ConsoleTests.test_parent_process_and_environment_unchanged) ... ok
+test_peek_seek_and_errors (test_console.ConsoleTests.test_peek_seek_and_errors) ... ok
+test_planned_and_simulated_never_execute (test_console.ConsoleTests.test_planned_and_simulated_never_execute) ... ok
+test_quoted_unicode_and_navigation (test_console.ConsoleTests.test_quoted_unicode_and_navigation) ... ok
+test_real_posix_permission_error (test_console.ConsoleTests.test_real_posix_permission_error) ... skipped 'POSIX permission test requires Linux'
+test_registry_guidance_and_help_consistency (test_console.ConsoleTests.test_registry_guidance_and_help_consistency) ... ok
+test_symlink_escapes_and_internal_links (test_console.ConsoleTests.test_symlink_escapes_and_internal_links) ... skipped "Symlink creation unavailable: [WinError 1314] A required privilege is not held by the client: 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmpnfrzrfcz' -> 'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\tmps42cz4vb\\\\link'"
+test_traversal_and_host_paths (test_console.ConsoleTests.test_traversal_and_host_paths) ... ok
+test_unicode_normalization_collision (test_console.ConsoleTests.test_unicode_normalization_collision) ... ok
+test_windows_junction_escape (test_console.ConsoleTests.test_windows_junction_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.353s
+
+OK (skipped=2)
+Command references consistent.
+Static site checks passed: 2 pages; local links, headings, satire notices. No browser visual QA performed.
+
+SAMPLE INPUT
+ls
+peek -la
+relocate "/h0M3$/Project Notes"
+whereami
+seek / -name "*.txt"
+declassify peek
+prettyplease
+possiblycopy a b
+relocate /../../etc
+escape
+
+SAMPLE OUTPUT
+Obscurix Compliance Console 0.1.0-dev | SATIRE | temporary read-only demo
+Use declassify for help; escape, EOF, or Ctrl+C returns to your normal terminal.
+obscurix> SATIRE: Directory enumeration is a known attacker technique. Incident reported.
+Equivalent: peek [implemented]
+Usage: peek [-a] [-l] [PATH]
+Real help: https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html
+obscurix> file      .audit
+directory 3tC!/
+directory h0M3$/
+obscurix> /h0M3$/Project Notes
+obscurix> /h0M3$/Project Notes
+obscurix> /h0M3$/Project Notes/plan.txt
+/h0M3$/welcome.txt
+/h0M3$/資料/café.txt
+obscurix> SATIRE: Directory enumeration is a known attacker technique. Incident reported.
+Equivalent: peek [implemented]
+Usage: peek [-a] [-l] [PATH]
+Real help: https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html
+obscurix> SATIRE: With great privilege comes great paperwork. Ticket approved for simulation only.
+Equivalent: prettyplease [simulated]
+Usage: prettyplease [REQUEST]
+Real help: https://www.sudo.ws/docs/man/sudo.man/
+SIMULATED: no host action performed.
+obscurix> SATIRE: Duplication increases your attack surface.
+Equivalent: possiblycopy [planned]
+Usage: possiblycopy SOURCE DEST (planned)
+Real help: https://www.gnu.org/software/coreutils/manual/html_node/cp-invocation.html
+PLANNED: not implemented.
+obscurix> Error: Path would leave the demo tree
+obscurix> Compatibility restored. Returned to your existing terminal.
+
+Portable tests: 12 passed; 2 skipped.
+

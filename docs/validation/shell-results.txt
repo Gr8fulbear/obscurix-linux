@@ -1,0 +1,4 @@
+﻿PowerShell fallback verified: cwd, ls alias and python resolution unchanged.
+PowerShell version: 5.1.19041.6456
+git version 2.54.0.windows.1
+
