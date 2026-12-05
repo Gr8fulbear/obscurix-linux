@@ -18,7 +18,8 @@ class ConsoleTests(unittest.TestCase):
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
-        self.root = Path(self.temporary.name)
+        # Windows runners may return an 8.3 TEMP alias; compare canonical paths.
+        self.root = Path(self.temporary.name).resolve(strict=True)
         populate(self.root)
         self.tree = DemoTree(self.root, parse_mappings([]))
         self.console = Console(self.tree)
