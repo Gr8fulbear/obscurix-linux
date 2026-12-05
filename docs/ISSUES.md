@@ -4,7 +4,7 @@ This file is the real local tracker for this pass. A hosted tracker awaits an ow
 
 | ID | State | Work / acceptance |
 |---|---|---|
-| ISSUE-001 | Publication pending | Owner selected public Gr8fulbear/obscurix-linux. Repository created; source upload and hosted checks are being completed. |
+| ISSUE-001 | Complete | Owner selected public Gr8fulbear/obscurix-linux. Public source published on main; Issues, Discussions and private security reporting enabled. |
 | ISSUE-002 | Complete | Owner selected MIT; LICENSE added with Gr8fulbear and ObscurIX contributors as holders. |
 | ISSUE-003 | Complete | GitHub private vulnerability reporting enabled; SECURITY.md updated. No release support SLA promised. |
 | ISSUE-004 | Pending environment | Run complete suite in disposable Debian with Python 3.12+, ensure Linux symlink test passes rather than skips, verify POSIX permissions and shell fallback; see validation report. |

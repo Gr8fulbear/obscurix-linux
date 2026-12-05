@@ -1,6 +1,6 @@
 # First contribution opportunities
 
-These are scoped proposals, not claims that hosted issues already exist. Open or claim an issue before substantial work to avoid duplication.
+Starter issues are open for [Debian validation](https://github.com/Gr8fulbear/obscurix-linux/issues/1), [filesystem research](https://github.com/Gr8fulbear/obscurix-linux/issues/2) and [accessibility](https://github.com/Gr8fulbear/obscurix-linux/issues/3). Other rows are scoped proposals. Open or claim an issue before substantial work to avoid duplication.
 
 | Task | Scope | Acceptance evidence |
 | --- | --- | --- |
