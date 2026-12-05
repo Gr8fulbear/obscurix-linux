@@ -14,7 +14,7 @@ Owner decisions are recorded in docs/ISSUES.md. Local work does not authorize a 
 
 ## Contributor launch and research direction
 
-The owner has authorized a public GitHub repository at gratefuldeadbolt/obscurix-linux and selected MIT licensing. The current deliverable is the Compliance Console plus website and contributor research invitation, not an installable distro. See [RFA-IX](RFA-IX.md) and [starter tasks](docs/CONTRIBUTOR_TASKS.md).
+The owner has authorized a public GitHub repository at Gr8fulbear/obscurix-linux and selected MIT licensing. The current deliverable is the Compliance Console plus website and contributor research invitation, not an installable distro. See [RFA-IX](RFA-IX.md) and [starter tasks](docs/CONTRIBUTOR_TASKS.md).
 
 Future distro work will explore Observer, Compliant and Fully LOST profiles; relocated layouts, buried-root/rhizome navigation, an installation ceremony, and application compatibility. Each proposal requires an isolated experiment and evidence before it becomes an implementation claim. OiX-issued updates would require their own adaptation and validation; upstream compatibility is not assumed.
 

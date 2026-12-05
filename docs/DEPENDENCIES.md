@@ -2,7 +2,7 @@
 
 | Item | Use | Provenance / license status |
 |---|---|---|
-| Project Python / HTML / CSS / documents | Local prototype | Created for this repository; MIT; copyright holder gratefuldeadbolt and ObscurIX contributors |
+| Project Python / HTML / CSS / documents | Local prototype | Created for this repository; MIT; copyright holder Gr8fulbear and ObscurIX contributors |
 | MASTER_HANDOVER.md | Supplied brief | User-provided text, retained including title typo; not a blanket third-party license |
 | Python standard library | Runtime/test/generation | External installed interpreter; not vendored; retain upstream Python licensing if later redistributed |
 | Git / PowerShell / Windows | Development tools | External tools, not bundled |

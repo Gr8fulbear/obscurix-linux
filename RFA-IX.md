@@ -40,7 +40,7 @@ The proposed buried-root and rhizome architecture is research. Linux processes s
 
 ## Participate
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md), choose a [starter task](docs/CONTRIBUTOR_TASKS.md), and submit a focused issue or pull request once the repository is public. Include the claim, experiment, expected result and observed result. Work on controlled fixtures or disposable environments, and preserve a reliable recovery route.
+Read [CONTRIBUTING.md](CONTRIBUTING.md), choose a [starter task](docs/CONTRIBUTOR_TASKS.md), and submit a focused issue or pull request at https://github.com/Gr8fulbear/obscurix-linux. Include the claim, experiment, expected result and observed result. Work on controlled fixtures or disposable environments, and preserve a reliable recovery route.
 
 Propose one established convention you believe has escaped adequate suspicion.
 

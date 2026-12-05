@@ -254,6 +254,6 @@ Official logo line: **O for Obscurix, IX for Linux, nine for reasons unknown.**
 
 ## Public launch authorization and current invitation
 
-The owner authorized publication to the public GitHub repository `gratefuldeadbolt/obscurix-linux` and selected MIT. `LICENSE` records the grant. `RFA-IX.md` invites contributors, `docs/CONTRIBUTOR_TASKS.md` scopes first contributions, and `docs/LAUNCH.md` tracks actual publication state. These decisions supersede earlier pending owner/license/publication instructions for this specific repository. Domains, purchases and unsolicited community outreach remain outside the authorization.
+The owner authorized publication to the public GitHub repository `Gr8fulbear/obscurix-linux` and selected MIT. `LICENSE` records the grant. `RFA-IX.md` invites contributors, `docs/CONTRIBUTOR_TASKS.md` scopes first contributions, and `docs/LAUNCH.md` tracks actual publication state. These decisions supersede earlier pending owner/license/publication instructions for this specific repository. Domains, purchases and unsolicited community outreach remain outside the authorization.
 
 The launch positions ObscurIX (OiX) as a working Compliance Console and research initiative toward an operational distro. Proposed Observer, Compliant and Fully LOST profiles and rhizome/buried-root architecture are not implemented distro features. Public copy remains deadpan; engineering status remains factual.

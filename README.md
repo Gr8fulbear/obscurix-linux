@@ -15,7 +15,7 @@ Our assessment identified convenience as an insufficiently investigated source o
 
 Development build, version `0.1.0-dev`; no released distribution, installer, ISO, desktop, hardware, hosted service or downloads. M0 documentation and site scaffold are drafted; M1 implements a read-only Python Compliance Console. Debian validation is pending. See [validation](docs/validation/REPORT.md), [roadmap](ROADMAP.md) and the [local issue tracker](docs/ISSUES.md).
 
-Code and project documentation are available under the [MIT License](LICENSE). Artwork provenance is recorded in [the asset inventory](docs/DEPENDENCIES.md). Public GitHub publication is authorized for `gratefuldeadbolt/obscurix-linux`; publication status is tracked in [the launch record](docs/LAUNCH.md). No public ISO or hosted service is claimed.
+Code and project documentation are available under the [MIT License](LICENSE). Artwork provenance is recorded in [the asset inventory](docs/DEPENDENCIES.md). Public GitHub publication is authorized for `Gr8fulbear/obscurix-linux`; publication status is tracked in [the launch record](docs/LAUNCH.md). No public ISO or hosted service is claimed.
 
 ## Run locally
 
