@@ -1,4 +1,4 @@
-# LOST artwork, version 1
+# TiX artwork, version 1 (original LOST designation)
 
 - File: `lost-penguin-v1.png`
 - Created: 2026-12-05 with the built-in image-generation tool.
@@ -26,3 +26,7 @@ Edit this Obscurix LOST side-profile emblem. Preserve the side-facing penguin si
 ## Emblem review note
 
 The generated emblem is a raster concept with some remaining soft shading; it is not a finished flat vector mark. Its source PNG is 1536 x 1024 RGBA with transparency.
+
+## Mascot name update
+
+The character is now named TiX. LOST is his official designation (Location Obfuscated for Security and Trust), which remains printed on the original badge. Historical generation prompts above are reproduced verbatim, and asset filenames are retained to preserve provenance and working links.

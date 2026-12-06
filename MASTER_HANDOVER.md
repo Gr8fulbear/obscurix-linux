@@ -22,9 +22,9 @@ This is editorial doctrine, not executable security logic. Keep technical docume
 
 ## Current mascot direction
 
-See [website/assets/LOGO.md](website/assets/LOGO.md) for the owner-selected O-with-centered-IX logo, its purpose and usage. O stands for Obscurix, IX is nine for reasons unknown and a playful nod to Linux. LOST remains the penguin mascot.
+See [website/assets/LOGO.md](website/assets/LOGO.md) for the owner-selected O-with-centered-IX logo, its purpose and usage. O stands for Obscurix, IX is nine for reasons unknown and a playful nod to Linux. TiX remains the penguin mascot.
 
-See [MASCOT.md](MASCOT.md) for LOST, the official penguin mascot, approved copy, visual direction and proposed website behavior. This supplements the historical brief below.
+See [MASCOT.md](MASCOT.md) for TiX, the official penguin mascot, approved copy, visual direction and proposed website behavior. This supplements the historical brief below.
 
 ## 1. Project vision
 

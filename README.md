@@ -6,7 +6,7 @@
 
 Our assessment identified convenience as an insufficiently investigated source of security incidents. ObscurIX is conducting its removal assessment.
 
-**[RFA-IX: Request for Authorized Confusion](RFA-IX.md)** invites contributors to explore command semantics, filesystem conventions and a future operational Linux environment. Start with the working Compliance Console below or a [bounded contributor task](docs/CONTRIBUTOR_TASKS.md). LOST, our penguin mascot, remains unavailable for location verification.
+**[RFA-IX: Request for Authorized Confusion](RFA-IX.md)** invites contributors to explore command semantics, filesystem conventions and a future operational Linux environment. Start with the working Compliance Console below or a [bounded contributor task](docs/CONTRIBUTOR_TASKS.md). TiX, our penguin mascot, remains unavailable for location verification.
 
 
 **SATIRE:** Obscurix is a fictional enterprise cybersecurity vendor. Obfuscation is not encryption or real security. Certifications, hardware and editions are fictional concepts.

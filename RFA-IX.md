@@ -8,7 +8,7 @@ Competence required. Confidence subject to review.
 
 ## Available for inspection
 
-A working Python Compliance Console, generated command registry, original LOST penguin artwork, O-with-IX identity and a local static website. Version 0.1.0-dev runs against a temporary controlled filesystem. No installable distribution or ISO is available yet. Follow [the README](README.md) to run it.
+A working Python Compliance Console, generated command registry, original TiX penguin artwork, O-with-IX identity and a local static website. Version 0.1.0-dev runs against a temporary controlled filesystem. No installable distribution or ISO is available yet. Follow [the README](README.md) to run it.
 
 ObscurIX is a satire and systems-research project. Claims of superior security, fictional certifications and the explanations below are institutional parody, not security guarantees. Engineering findings and actual implementation status are recorded plainly.
 

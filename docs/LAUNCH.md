@@ -9,7 +9,7 @@
 
 ## Prepared materials
 
-README, RFA-IX, contributor tasks, current website/LOST/logo assets, issue and pull-request templates, and Linux/Windows CI configuration. Local validation passed: 12 tests passed, 2 Windows/platform skips; generated references and all three static pages passed. The first hosted CI run was observed in progress, not yet recorded as passing.
+README, RFA-IX, contributor tasks, current website/TiX/logo assets, issue and pull-request templates, and Linux/Windows CI configuration. Local validation passed: 12 tests passed, 2 Windows/platform skips; generated references and all three static pages passed. The first hosted CI run was observed in progress, not yet recorded as passing.
 
 ## Repository configuration after creation
 
