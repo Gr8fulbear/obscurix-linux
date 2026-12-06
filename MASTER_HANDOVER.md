@@ -257,3 +257,7 @@ Official logo line: **O for Obscurix, IX for Linux, nine for reasons unknown.**
 The owner authorized publication to the public GitHub repository `Gr8fulbear/obscurix-linux` and selected MIT. `LICENSE` records the grant. `RFA-IX.md` invites contributors, `docs/CONTRIBUTOR_TASKS.md` scopes first contributions, and `docs/LAUNCH.md` tracks actual publication state. These decisions supersede earlier pending owner/license/publication instructions for this specific repository. Domains, purchases and unsolicited community outreach remain outside the authorization.
 
 The launch positions ObscurIX (OiX) as a working Compliance Console and research initiative toward an operational distro. Proposed Observer, Compliant and Fully LOST profiles and rhizome/buried-root architecture are not implemented distro features. Public copy remains deadpan; engineering status remains factual.
+
+## TiX character addition: temporal fascination
+
+TiX is obsessed with TIME: multiple watches, meticulous punctuality and inability to establish an agreed time. He wants correct time while enforcing Temporal Confidentiality Policy: synchronized clocks permit event correlation, so his watches must disagree. His name evokes ticking. See MASCOT.md for approved lines and future visual direction. This is fictional policy; real system clocks, timestamps and synchronization must remain reliable. Existing artwork is unchanged.

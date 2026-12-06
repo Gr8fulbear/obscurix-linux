@@ -72,3 +72,30 @@ All security claims and credentials associated with TiX are satire. Obfuscation 
 ## Naming and existing artwork
 
 TiX is the mascot name, connecting him to OiX and its IX identity. LOST remains his official designation: Location Obfuscated for Security and Trust. The original artwork badge still reads LOST, identifying that designation rather than his name. Existing asset filenames and verbatim historical generation prompts are retained for provenance. Fully LOST remains the proposed installation-profile name, and the separate fictional LOST certification remains unchanged. TiX is an original penguin character with a nod to Tux, not a claim that the artwork was derived from Tux.
+
+## Fascination with time
+
+TiX is obsessively punctual and incapable of establishing an agreed time. His name evokes a clock ticking. He constantly checks several watches, none of which agree, and consults timepieces whenever anyone asks for his location. Time is the one coordinate he believes he can determine; institutional policy prevents him from doing so.
+
+His defining contradiction: he desperately wants the correct time while administering policies that prevent anyone from establishing it. He records discrepancies with meticulous precision and treats agreement between clocks as a confidentiality incident. He is earnest, conscientious and entirely confident that another watch will resolve the matter.
+
+### Temporal Confidentiality Policy
+
+Synchronized clocks allow observers to correlate events. TiX therefore maintains independent times for each wrist. A predictable schedule reveals future whereabouts; appointments are assigned separate arrival and attendance times.
+
+He is never late. His arrival has occurred in a different approved timeframe.
+
+### Character lines
+
+- "I cannot confirm where I am. I can confirm that I'm late."
+- "These watches disagree. Independent verification is working."
+- "Your appointment is at 09:00. Disclosure of the timezone requires separate authorization."
+- "The meeting has been postponed until its original time can no longer be established."
+
+### Visual direction
+
+Future artwork may show TiX checking multiple disagreeing watches while retaining his confused expression, security credentials, upside-down map and classified compass. The existing artwork is unchanged; this is a character and future-art direction update.
+
+### Engineering boundary
+
+Temporal policy is fictional character behavior and presentation copy. Do not implement actual clock drift, disable time synchronization, falsify audit timestamps or break certificates, authentication, scheduling or updates to enact the joke. Reliable system time remains an engineering requirement.
